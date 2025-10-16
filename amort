@@ -1,0 +1,17 @@
+<?php
+$esavings = $_POST["esavings"];
+
+function getSum1($num1, $num2, $num3, $num4, $num5, $num6, $num7, $num8, $num9, $num10, $num11, $num12, $num13, $esavings) {
+  $sum = $num1 + $num2 + $num3 + $num4 + $num5 + $num6 + $num7 + $num8 + $num9 + $num10 + $num11 + $num12 + $esavings;
+  $pro = $num13 - $sum;
+  echo '<b>' . number_format($pro, 2) . '</b>';
+}
+
+// Call the function with $esavings included
+getSum1(
+  $_POST['lbal'], $_POST['lint'], $_POST['lfin'], $_POST['laint'],
+  $_POST['sf'], $_POST['slp'], $_POST['nf'], $_POST['cs'],
+  $_POST['rod'], $_POST['af'], $_POST['stampf'], $_POST['mf'],
+  $_POST['lamt'], $_POST['esavings']
+);
+?>
